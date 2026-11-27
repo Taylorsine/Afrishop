@@ -105,3 +105,30 @@ nav a:hover {
     font-weight: bold;
     font-size: 18px;
 }
+
+
+#contact {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f8f7f3;
+}
+
+#contact h2 {
+    color: #24543f;
+}
+
+#contact p {
+    color: #555;
+    font-size: 16px;
+}
+
+footer {
+    background-color: #24543f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
