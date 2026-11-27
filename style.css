@@ -4,6 +4,29 @@ body {
     margin: 0;
 }
 
-h1 {
-    color: darkgreen;
+header {
+    background-color: #24543f;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #e8d9b5;
 }
