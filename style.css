@@ -30,3 +30,33 @@ nav a {
 nav a:hover {
     color: #e8d9b5;
 }
+
+
+#accueil {
+    background-color: #e9dfc8;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#accueil h2 {
+    color: #24543f;
+    font-size: 32px;
+}
+
+#accueil p {
+    color: #555;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #24543f;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #173b2c;
+}
