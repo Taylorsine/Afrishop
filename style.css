@@ -132,3 +132,42 @@ footer {
 footer p {
     margin: 0;
 }
+
+
+/* Correction responsive du catalogue */
+
+.catalogue {
+    flex-wrap: wrap;
+}
+
+.carte {
+    min-width: 250px;
+}
+
+/* Affichage sur tablette et téléphone */
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .catalogue {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carte {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    #accueil h2 {
+        font-size: 25px;
+    }
+}
